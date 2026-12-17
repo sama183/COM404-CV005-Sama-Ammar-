@@ -21,3 +21,23 @@ python data/download_data.py
 python -m src.train
 python -m src.evaluate
 ```
+## Results
+
+| LBP (P, R) | Dim | Classifier | 0° (%) | 30° (%) | 60° (%) | 90° (%) |
+| :--- | :---: | :--- | :---: | :---: | :---: | :---: |
+| (8,1) | 10 | 1-NN (chi2) | 83.21 | 34.07 | 36.54 | 80.00 |
+| (8,1) | 10 | Linear SVM | 75.80 | 43.95 | 43.46 | 73.83 |
+| (16,2) | 18 | 1-NN (chi2) | 87.41 | 52.10 | 51.85 | 85.43 |
+| (16,2) | 18 | Linear SVM | 81.23 | 61.73 | 59.75 | 79.75 |
+| concat | 28 | 1-NN (chi2) | 91.85 | 54.32 | 55.06 | 88.89 |
+| concat | 28 | Linear SVM | 87.41 | 57.78 | 57.78 | 84.20 |
+
+![Chi-Square Distance Matrix](results/chi2_class_means_heatmap.png)
+
+## Report
+- [Two-Page Report (PDF)](report/report.pdf)
+
+## References & Acknowledgments
+- Dataset: Hayman et al., *On the significance of real-world conditions for material classification*, KTH-TIPS Database.
+- Libraries: `scikit-image`, `scikit-learn`, `OpenCV`, `NumPy`, `Matplotlib`, `Seaborn`.
+- AI assistance was used to structure and review the code and documentation; all experiments and reported numbers were produced by running this repository.
