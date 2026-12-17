@@ -35,7 +35,7 @@ python -m src.evaluate
 ![Chi-Square Distance Matrix](results/chi2_class_means_heatmap.png)
 
 ## Report
-- [Two-Page Report (PDF)](report/report.pdf)
+- [Two-Page Report (PDF)](report/Report.pdf)
 
 ## References & Acknowledgments
 - Dataset: Hayman et al., *On the significance of real-world conditions for material classification*, KTH-TIPS Database.
