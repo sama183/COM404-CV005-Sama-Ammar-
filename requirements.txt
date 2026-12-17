@@ -1,0 +1,6 @@
+scikit-image
+scikit-learn
+opencv-python
+numpy
+matplotlib
+seaborn
